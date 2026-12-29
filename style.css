@@ -1,0 +1,20 @@
+* {box-sizing:border-box}
+body {margin:auto; max-width:46rem; padding:0 1.15rem 3rem; background:#fffbef; color:#172e35; font:1.13rem/1.75 system-ui,sans-serif; overflow-wrap:anywhere}
+header,nav {display:flex;align-items:center;justify-content:space-between;gap:.7rem;flex-wrap:wrap}
+header {padding:1.4rem 0;border-bottom:2px solid}
+.brand {display:flex;align-items:center;gap:.65rem;text-decoration:none;font:900 1.3rem system-ui;color:inherit;letter-spacing:-.03em}
+a {color:#00625b;text-underline-offset:.2em}
+a:hover {color:#9b3912}
+a:focus-visible {outline:3px solid #bd4913;outline-offset:4px}
+section {padding-top:1.3rem}
+section+section {margin-top:3rem;border-top:2px solid}
+h1,h2 {line-height:1.35;margin:.6rem 0}
+h1 {font-size:clamp(1.65rem,5vw,2.55rem);letter-spacing:-.035em}
+h2 {font-size:1.33rem;margin-top:2rem}
+p {margin:.65rem 0}
+aside {padding:1rem 1.2rem;background:#ddf6e9;border-left:5px solid #00625b;margin:1.5rem 0}
+.hero {padding:2rem 0 1rem}
+.hero h1 {font-size:clamp(2.4rem,8vw,4rem)}
+nav a {padding:.55rem 1rem;background:#173e40;color:white;border-radius:.45rem;text-decoration:none;font-weight:700}
+nav a:hover {background:#00625b;color:white}
+@media print {header,nav {display:none}}
